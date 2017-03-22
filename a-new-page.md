@@ -1,0 +1,1 @@
+this is a new page, just know how to write wiki
